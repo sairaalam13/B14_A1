@@ -7,42 +7,46 @@
     <link rel="stylesheet" href="./styles.css">
     <style> 
       body{
-        background-color: 100px solid rgb(140, 76, 20) ;
-        max-width: 1280px;
-        
+        background-color: white;
+        color: rgb(33, 33, 53);
       }
     </style>
 </head>
 <body>
     <header>
-        <main> 
+       
             <nav class="nav-bar">
                 <div class="logo">
                     
                     <img src="./assets/logo.png" alt="Logo">
+                </div>
+                  
                    
-                <ul>
+                 <ul class="nav_links">
                     <li><a href="./speaker.html">Speakers</a></li>
                     <li><a href="./schedual.html"></a>Schedule</li>
                     <li><a href="./tracks.html"></a>Tracks</li>
                     <li><a href="./venue.html"></a>Venue</li>
                     <li><a href="./blog.html"></a>Blog</li>
-                </ul>
-                <button class="button">Register Now</button>
-                </div>
+                 </ul>
+                  <button class="btn_nav">Register Now</button>
+            
             </nav>
+    </header>
+            <main>
             <section class="banner">
+                <div class="overplay">
+                <img src="./assets/banner.jpg" alt="Banner Image">
+                </div>
                 <div class="banner_content">
-                    <h1>Code. Connect. Create </h1>
-                    <P>Join 4,000+ engineers, founders, and builders at the premier developer conference of 2026.</P>
+                    <h1>Code. <em> Connect. </em> Create  </h1>
+                    <P>Join 4,000+ engineers, founders, and builders at the premier developer conference of 2026. Three days of cutting-edge talks, hands-on workshops, and meaningful connections.</P>
                      <button class="button"> Register Now</button>
                 </div>
-                <div class="banner">
-                    <img src="./assets/banner.jpg" alt="Banner Image">
-                </div>
+               
             </section>
             <section class="speaker-section">
-                <h2 class="speaker-card">Meet the Speskers</h2>
+                <h2 class="speaker_card"><b>Meet the Speskers</b></h2>
                 <div class="speaker-grid">
                  <article class="speaker-card">
                     <img src="./assets/andrej.png" alt="Andrej Karpathy">
@@ -73,6 +77,7 @@
             </section>
             <section class="pricing-section">
                 <h2 class="section-title">Secure Your Spot</h2>
+                <p class="section_subtitle">Early bird pricing ends August 15, 2026.</p>
                 <div class="pricing_grid">
                 <div class="price_card">
                     <h4>STANDARD</h4>
@@ -125,8 +130,82 @@
 
             </section>
         </main>
-    </header>
     
+    <!-- Beyond the Conference -->
+<section class="extra-events">
+
+    <h2 class="extra-heading">Beyond the Conference</h2>
+    <p class="extra-text">
+        Explore exciting opportunities outside the main conference sessions.
+    </p>
+
+    <div class="event-wrapper">
+
+        <!-- AI Hackathon -->
+        <article class="hack-box">
+            <h3>🤖 AI Hackathon</h3>
+
+            <p>
+                Collaborate with developers and build innovative AI solutions
+                during our special hackathon challenge.
+            </p>
+
+            <ul class="hack-info">
+                <li>Team Size: 2–4 Members</li>
+                <li>Prize Pool: $10,000+</li>
+            </ul>
+
+            <button class="hack-btn">Join Hackathon</button>
+        </article>
+
+        <!-- Career Zone -->
+        <article class="career-box">
+            <h3>💼 Career Zone</h3>
+
+            <p>
+                Meet recruiters, discover internships, and expand your
+                professional network.
+            </p>
+
+            <ul class="career-list">
+                <li>Networking Sessions</li>
+                <li>Internship Opportunities</li>
+                <li>Recruiter Meetups</li>
+                <li>Resume Reviews</li>
+            </ul>
+        </article>
+
+    </div>
+
+    <!-- FAQ -->
+    <div class="question-area">
+
+        <h3 class="faq-heading">Quick FAQ</h3>
+
+        <div class="answer-box">
+            <h4>How do I register for the hackathon?</h4>
+            <p>
+                You can register online through the DevConf registration page.
+            </p>
+        </div>
+
+        <div class="answer-box">
+            <h4>Can I access the Career Zone with a conference ticket?</h4>
+            <p>
+                Yes, Career Zone access is included with all conference passes.
+            </p>
+        </div>
+
+        <div class="answer-box">
+            <h4>Will participants receive certificates?</h4>
+            <p>
+                Yes, digital certificates will be provided after the event.
+            </p>
+        </div>
+
+    </div>
+
+</section>
     <footer class="footer">
         <div class="footer-top">
           <div class="logo">
